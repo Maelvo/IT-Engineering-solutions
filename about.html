@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Maelvo Business Enterprise</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: #1a1a2e; background: white; overflow-x: hidden; }
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Navigation */
+        nav { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); box-shadow: 0 8px 32px rgba(0,0,0,0.15); position: sticky; top: 0; z-index: 1000; }
+        .nav-content { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; }
+        .logo { font-size: 22px; font-weight: 900; color: white; text-decoration: none; letter-spacing: 1px; font-style: italic; }
+        .logo-sub { font-size: 10px; letter-spacing: 2px; color: #00d46a; font-weight: 700; }
+        .nav-links { display: flex; gap: 35px; list-style: none; }
+        .nav-links a { text-decoration: none; color: white; font-weight: 600; font-size: 14px; transition: all 0.3s; position: relative; }
+        .nav-links a:after { content: ''; position: absolute; bottom: -5px; left: 0; width: 0; height: 3px; background: linear-gradient(135deg, #00a651, #00d46a); transition: width 0.3s; border-radius: 2px; }
+        .nav-links a:hover { color: #00d46a; }
+        .nav-links a:hover:after { width: 100%; }
+        .nav-links a.active { color: #00d46a; }
+        .nav-links a.active:after { width: 100%; }
+        .nav-cta { background: linear-gradient(135deg, #00a651, #00d46a); color: white; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 14px; transition: all 0.3s; box-shadow: 0 8px 20px rgba(0, 166, 81, 0.3); }
+        .nav-cta:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgba(0, 166, 81, 0.4); }
+        
+        /* Utils */
+        .btn { padding: 14px 36px; border-radius: 8px; font-weight: 700; text-decoration: none; display: inline-block; transition: all 0.3s; border: none; cursor: pointer; font-size: 15px; }
+        .btn-primary { background: linear-gradient(135deg, #00a651, #00d46a); color: white; box-shadow: 0 8px 20px rgba(0, 166, 81, 0.3); }
+        .btn-primary:hover { transform: translateY(-4px); box-shadow: 0 12px 35px rgba(0, 166, 81, 0.4); }
+        
+        .grid { display: grid; gap: 24px; }
+        .grid-2 { grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); }
+        .grid-4 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+        
+        @media (max-width: 1024px) {
+            .container { padding: 0 16px; }
+            .grid-2 { grid-template-columns: 1fr; }
+            .grid-4 { grid-template-columns: repeat(2, 1fr); }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .nav-cta { padding: 10px 20px; font-size: 12px; }
+            .logo { font-size: 18px; }
+            .logo-sub { font-size: 8px; }
+            .grid-2 { grid-template-columns: 1fr; }
+            .grid-4 { grid-template-columns: 1fr; }
+            .container { padding: 0 12px; }
+        }
+        
+        @media (max-width: 480px) {
+            .container { padding: 0 10px; }
+            .logo { font-size: 16px; }
+            .nav-cta { padding: 8px 16px; font-size: 11px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="nav-content">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <img src="maelvo-logo.png" alt="Maelvo Logo" style="height: 50px; width: auto;">
+                    <div class="logo">Maelvo<br><span class="logo-sub">BUSINESS ENTERPRISE</span></div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <a href="contact.html" class="nav-cta">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3a2e 100%); color: white; padding: 100px 0; text-align: center; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: -100px; left: -100px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(0, 212, 106, 0.15), transparent); border-radius: 50%;"></div>
+        <div class="container" style="position: relative; z-index: 1;">
+            <h1 style="font-size: 72px; font-weight: 900; margin-bottom: 16px;">About Maelvo</h1>
+            <p style="font-size: 18px; color: rgba(255,255,255,0.95); max-width: 700px; margin-left: auto; margin-right: auto;">
+                Leading IT and Engineering Solutions Provider in Southern Africa
+            </p>
+        </div>
+    </section>
+
+    <!-- Company Background -->
+    <section style="background: white; padding: 100px 0;">
+        <div class="container">
+            <div class="grid grid-2" style="gap: 60px; align-items: center;">
+                <div>
+                    <h2 style="font-size: 48px; font-weight: 900; color: #1a1a2e; margin-bottom: 24px;">Our Story</h2>
+                    <p style="color: #666; line-height: 1.9; margin-bottom: 20px; font-size: 16px;">
+                        Maelvo Business Consultancy was established in 2010 upon realizing the need to participate in the IT and engineering industry. Having been in the industry for a number of years, Maelvo is a <strong style="color: #00a651;">100% black owned company</strong> with offices in Limpopo & Mpumalanga.
+                    </p>
+                    <p style="color: #666; line-height: 1.9; margin-bottom: 20px; font-size: 16px;">
+                        Since our inception, Maelvo has been servicing clients through internal resources and strategic partnerships with other established companies. Our company is manned by skilled, qualified personnel, providing on-site installations and repair services to customers, thereby assisting them in keeping their downtime to an absolute minimum.
+                    </p>
+                    <p style="color: #666; line-height: 1.9; font-size: 16px;">
+                        Our understanding of the markets, business, and individuals enables Maelvo to facilitate the perfect match between all parties and deliver exceptional solutions.
+                    </p>
+                </div>
+                <div style="background: linear-gradient(135deg, #00a651, #00d46a); border-radius: 20px; padding: 60px 40px; color: white; text-align: center; box-shadow: 0 20px 60px rgba(0, 166, 81, 0.3); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -50px; right: -50px; width: 200px; height: 200px; background: radial-gradient(circle, rgba(255,255,255,0.1), transparent); border-radius: 50%;"></div>
+                    <div style="font-size: 80px; margin-bottom: 16px; position: relative; z-index: 1;">🚀</div>
+                    <h3 style="font-size: 48px; font-weight: 900; margin-bottom: 12px; position: relative; z-index: 1;">Since 2010</h3>
+                    <p style="font-size: 18px; color: rgba(255,255,255,0.95); font-weight: 600; position: relative; z-index: 1;">Delivering Excellence in IT & Engineering</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section style="background: linear-gradient(135deg, #f0f8ff 0%, white 100%); padding: 100px 0;">
+        <div class="container">
+            <div class="grid grid-2" style="gap: 40px;">
+                <div style="background: linear-gradient(135deg, #00a651, #00d46a); border-radius: 16px; padding: 40px; box-shadow: 0 12px 40px rgba(0, 166, 81, 0.2); color: white; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(255,255,255,0.1), transparent); border-radius: 50%;"></div>
+                    <div style="font-size: 48px; margin-bottom: 16px; position: relative; z-index: 1;">🎯</div>
+                    <h3 style="font-size: 24px; font-weight: 900; margin-bottom: 16px; position: relative; z-index: 1;">Our Mission</h3>
+                    <p style="font-size: 15px; color: rgba(255,255,255,0.95); line-height: 1.9; position: relative; z-index: 1;">
+                        We empower organizations to achieve their goals by delivering expert IT and engineering services that prioritize strategic planning, transparent communication, and measurable results. Our mission is to drive success through collaboration, agility, and excellence in execution.
+                    </p>
+                </div>
+                <div style="background: linear-gradient(135deg, #1a1a2e, #16213e); border-radius: 16px; padding: 40px; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2); color: white; position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(0,212,106,0.1), transparent); border-radius: 50%;"></div>
+                    <div style="font-size: 48px; margin-bottom: 16px; position: relative; z-index: 1;">✨</div>
+                    <h3 style="font-size: 24px; font-weight: 900; margin-bottom: 16px; position: relative; z-index: 1;">Our Vision</h3>
+                    <p style="font-size: 15px; color: rgba(255,255,255,0.95); line-height: 1.9; position: relative; z-index: 1;">
+                        To be the leading force in transforming ideas into impactful realities through innovative, efficient, and sustainable project management solutions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section style="background: white; padding: 100px 0;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 48px; font-weight: 900; color: #1a1a2e; margin-bottom: 16px;">Our Core Values</h2>
+                <p style="font-size: 16px; color: #666; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    The principles that guide everything we do
+                </p>
+            </div>
+            <div class="grid grid-4" style="gap: 30px;">
+                <div style="background: linear-gradient(135deg, #00a651, #00d46a); border-radius: 16px; padding: 32px; text-align: center; color: white; box-shadow: 0 12px 40px rgba(0, 166, 81, 0.2); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -50px; right: -50px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(255,255,255,0.1), transparent); border-radius: 50%;"></div>
+                    <div style="font-size: 48px; margin-bottom: 12px; position: relative; z-index: 1;">💡</div>
+                    <h3 style="font-size: 18px; font-weight: 900; margin-bottom: 8px; position: relative; z-index: 1;">Innovation</h3>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 13px; line-height: 1.6; position: relative; z-index: 1;">Constantly pushing boundaries and exploring new possibilities.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #1a1a2e, #16213e); border-radius: 16px; padding: 32px; text-align: center; color: white; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -50px; right: -50px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(0,212,106,0.1), transparent); border-radius: 50%;"></div>
+                    <div style="font-size: 48px; margin-bottom: 12px; position: relative; z-index: 1;">🤝</div>
+                    <h3 style="font-size: 18px; font-weight: 900; margin-bottom: 8px; position: relative; z-index: 1;">Integrity</h3>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 13px; line-height: 1.6; position: relative; z-index: 1;">Honest and transparent in all our dealings and interactions.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #0f3a2e, #1a5a47); border-radius: 16px; padding: 32px; text-align: center; color: white; box-shadow: 0 12px 40px rgba(0, 166, 81, 0.15); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -50px; right: -50px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(255,255,255,0.1), transparent); border-radius: 50%;"></div>
+                    <div style="font-size: 48px; margin-bottom: 12px; position: relative; z-index: 1;">🏆</div>
+                    <h3 style="font-size: 18px; font-weight: 900; margin-bottom: 8px; position: relative; z-index: 1;">Excellence</h3>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 13px; line-height: 1.6; position: relative; z-index: 1;">Pursuing superior quality in every project and interaction.</p>
+                </div>
+                <div style="background: linear-gradient(135deg, #00a651, #00d46a); border-radius: 16px; padding: 32px; text-align: center; color: white; box-shadow: 0 12px 40px rgba(0, 166, 81, 0.2); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -50px; right: -50px; width: 120px; height: 120px; background: radial-gradient(circle, rgba(255,255,255,0.1), transparent); border-radius: 50%;"></div>
+                    <div style="font-size: 48px; margin-bottom: 12px; position: relative; z-index: 1;">🌟</div>
+                    <h3 style="font-size: 18px; font-weight: 900; margin-bottom: 8px; position: relative; z-index: 1;">Collaboration</h3>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 13px; line-height: 1.6; position: relative; z-index: 1;">Working together to achieve shared goals and success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Maelvo -->
+    <section style="background: linear-gradient(135deg, #f0f8ff 0%, white 100%); padding: 100px 0;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 48px; font-weight: 900; color: #1a1a2e; margin-bottom: 16px;">Why Choose Maelvo?</h2>
+                <p style="font-size: 16px; color: #666; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    Industry-leading expertise and proven track record
+                </p>
+            </div>
+            <div class="grid grid-4" style="gap: 30px;">
+                <div style="background: white; border-radius: 16px; padding: 40px; text-align: center; box-shadow: 0 8px 24px rgba(0, 166, 81, 0.1); border-top: 4px solid #00a651;">
+                    <div style="font-size: 56px; margin-bottom: 16px;">⚡</div>
+                    <h3 style="font-size: 18px; font-weight: 900; color: #1a1a2e; margin-bottom: 12px;">Fast Turnaround</h3>
+                    <p style="color: #666; font-size: 14px; line-height: 1.8;">Quick project delivery without compromising quality or standards</p>
+                </div>
+                <div style="background: white; border-radius: 16px; padding: 40px; text-align: center; box-shadow: 0 8px 24px rgba(0, 166, 81, 0.1); border-top: 4px solid #00d46a;">
+                    <div style="font-size: 56px; margin-bottom: 16px;">🛡️</div>
+                    <h3 style="font-size: 18px; font-weight: 900; color: #1a1a2e; margin-bottom: 12px;">Reliable Support</h3>
+                    <p style="color: #666; font-size: 14px; line-height: 1.8;">24/7 technical support and maintenance for peace of mind</p>
+                </div>
+                <div style="background: white; border-radius: 16px; padding: 40px; text-align: center; box-shadow: 0 8px 24px rgba(0, 166, 81, 0.1); border-top: 4px solid #00a651;">
+                    <div style="font-size: 56px; margin-bottom: 16px;">💼</div>
+                    <h3 style="font-size: 18px; font-weight: 900; color: #1a1a2e; margin-bottom: 12px;">Expert Team</h3>
+                    <p style="color: #666; font-size: 14px; line-height: 1.8;">Certified professionals with years of industry experience</p>
+                </div>
+                <div style="background: white; border-radius: 16px; padding: 40px; text-align: center; box-shadow: 0 8px 24px rgba(0, 166, 81, 0.1); border-top: 4px solid #00d46a;">
+                    <div style="font-size: 56px; margin-bottom: 16px;">✅</div>
+                    <h3 style="font-size: 18px; font-weight: 900; color: #1a1a2e; margin-bottom: 12px;">Proven Results</h3>
+                    <p style="color: #666; font-size: 14px; line-height: 1.8;">Successful projects with 100+ satisfied clients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3a2e 100%); color: white; padding: 100px 0; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 56px; font-weight: 900; margin-bottom: 16px;">Let's Work Together</h2>
+            <p style="font-size: 18px; color: rgba(255,255,255,0.95); margin-bottom: 40px;">
+                Ready to partner with us? Let's discuss your project and discover how we can help.
+            </p>
+            <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); color: white; padding: 60px 0 20px; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: -100px; right: -100px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(0, 166, 81, 0.1), transparent); border-radius: 50%;"></div>
+        <div style="position: absolute; bottom: -100px; left: -100px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(0, 212, 106, 0.1), transparent); border-radius: 50%;"></div>
+        
+        <div class="container" style="position: relative; z-index: 1;">
+            <div class="grid grid-4" style="gap: 40px; margin-bottom: 40px;">
+                <div>
+                    <h3 style="font-size: 20px; font-weight: 900; margin-bottom: 16px; color: #00d46a;">Maelvo</h3>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 14px; line-height: 1.8; margin-bottom: 16px;">
+                        Leading provider of IT and Engineering solutions for modern businesses.
+                    </p>
+                    <div style="display: flex; gap: 12px;">
+                        <a href="https://wa.me/27731562393" target="_blank" style="width: 40px; height: 40px; background: linear-gradient(135deg, #00a651, #00d46a); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; font-size: 18px; transition: all 0.3s;">💬</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 style="font-size: 16px; font-weight: 900; margin-bottom: 16px; color: #00d46a;">Quick Links</h4>
+                    <ul style="list-style: none; font-size: 14px;">
+                        <li style="margin-bottom: 10px;"><a href="index.html" style="color: rgba(255,255,255,0.7); text-decoration: none; transition: all 0.3s;">→ Home</a></li>
+                        <li style="margin-bottom: 10px;"><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none; transition: all 0.3s;">→ Services</a></li>
+                        <li style="margin-bottom: 10px;"><a href="about.html" style="color: rgba(255,255,255,0.7); text-decoration: none; transition: all 0.3s;">→ About</a></li>
+                        <li><a href="contact.html" style="color: rgba(255,255,255,0.7); text-decoration: none; transition: all 0.3s;">→ Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 16px; font-weight: 900; margin-bottom: 16px; color: #00d46a;">Services</h4>
+                    <ul style="list-style: none; font-size: 14px;">
+                        <li style="margin-bottom: 10px;"><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">→ IT Solutions</a></li>
+                        <li style="margin-bottom: 10px;"><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">→ Engineering</a></li>
+                        <li style="margin-bottom: 10px;"><a href="services.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">→ Consulting</a></li>
+                        <li><a href="contact.html" style="color: rgba(255,255,255,0.7); text-decoration: none;">→ Support</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 16px; font-weight: 900; margin-bottom: 16px; color: #00d46a;">Contact</h4>
+                    <p style="margin-bottom: 12px; font-size: 14px;">
+                        <strong style="color: #00d46a;">Tel:</strong><br>
+                        <a href="tel:0131690477" style="color: rgba(255,255,255,0.7); text-decoration: none;">013 690 1477</a><br>
+                        <a href="tel:0731562393" style="color: rgba(255,255,255,0.7); text-decoration: none;">073 156 2393</a>
+                    </p>
+                    <p style="font-size: 14px;">
+                        <strong style="color: #00d46a;">Fax:</strong><br>
+                        <span style="color: rgba(255,255,255,0.7);">086 665 0032</span>
+                    </p>
+                </div>
+            </div>
+            <div style="border-top: 1px solid rgba(0,212,106,0.2); padding-top: 20px; text-align: center;">
+                <p style="color: rgba(255,255,255,0.5); font-size: 13px;">
+                    © 2010 Maelvo Business Enterprise. All rights reserved. | Designed for Excellence
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Active nav link
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            const navLinks = document.querySelectorAll('.nav-links a');
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
